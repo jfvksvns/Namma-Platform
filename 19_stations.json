@@ -1,0 +1,112 @@
+{
+  "Yeshwanthpur (YPR)": {
+    "trains": [
+      {
+        "name": "Hampi Express",
+        "platform": "3",
+        "time": "14:30",
+        "coaches": ["Engine", "S1", "S2", "General", "Ladies", "S3", "B1", "Pantry"]
+      },
+      {
+        "name": "Karnataka Express",
+        "platform": "1",
+        "time": "16:15",
+        "coaches": ["Engine", "General", "Ladies", "S1", "S2", "B1"]
+      },
+      {
+        "name": "Bengaluru Local",
+        "platform": "2",
+        "time": "17:45",
+        "coaches": ["Engine", "General", "Ladies", "General"]
+      }
+    ]
+  },
+  "Krantivira Sangolli Rayanna (SBC)": {
+    "trains": [
+      {
+        "name": "Rajdhani Express",
+        "platform": "4",
+        "time": "15:00",
+        "coaches": ["Engine", "B1", "B2", "General", "Pantry"]
+      },
+      {
+        "name": "Chennai Express",
+        "platform": "6",
+        "time": "16:30",
+        "coaches": ["Engine", "S1", "General", "Ladies", "S2", "B1"]
+      },
+      {
+        "name": "Mysore Local",
+        "platform": "2",
+        "time": "18:00",
+        "coaches": ["Engine", "General", "Ladies", "General"]
+      }
+    ]
+  },
+  "Tumkur (TK)": {
+    "trains": [
+      {
+        "name": "Gol Gumbaz Express",
+        "platform": "1",
+        "time": "13:20",
+        "coaches": ["Engine", "General", "Ladies", "S1", "B1"]
+      },
+      {
+        "name": "Karnataka Sampark Kranti",
+        "platform": "2",
+        "time": "15:40",
+        "coaches": ["Engine", "S1", "General", "Ladies", "S2", "B1"]
+      },
+      {
+        "name": "Tumkur Local",
+        "platform": "3",
+        "time": "17:15",
+        "coaches": ["Engine", "General", "Ladies", "General"]
+      }
+    ]
+  },
+  "Whitefield (WF)": {
+    "trains": [
+      {
+        "name": "Bangalore Express",
+        "platform": "1",
+        "time": "14:45",
+        "coaches": ["Engine", "General", "Ladies", "S1", "B1"]
+      },
+      {
+        "name": "Tech City Local",
+        "platform": "2",
+        "time": "16:20",
+        "coaches": ["Engine", "General", "Ladies", "General"]
+      },
+      {
+        "name": "Outer Ring Express",
+        "platform": "3",
+        "time": "18:10",
+        "coaches": ["Engine", "S1", "General", "S2", "B1"]
+      }
+    ]
+  },
+  "Cantonment (CN)": {
+    "trains": [
+      {
+        "name": "Defense Express",
+        "platform": "2",
+        "time": "14:00",
+        "coaches": ["Engine", "General", "Ladies", "S1", "B1"]
+      },
+      {
+        "name": "Military Local",
+        "platform": "1",
+        "time": "15:30",
+        "coaches": ["Engine", "General", "Ladies", "General"]
+      },
+      {
+        "name": "City Center Express",
+        "platform": "3",
+        "time": "17:50",
+        "coaches": ["Engine", "S1", "General", "S2", "B1"]
+      }
+    ]
+  }
+}

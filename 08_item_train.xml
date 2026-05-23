@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/trainCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp"
+    android:contentDescription="Train Card">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Train Name and Platform -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/trainName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Train Name"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_dark"
+                android:contentDescription="Train Name" />
+
+            <TextView
+                android:id="@+id/platformBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Platform 1"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="4dp"
+                android:background="@color/primary_blue"
+                android:textSize="12sp"
+                android:contentDescription="Platform Number" />
+        </LinearLayout>
+
+        <!-- Time Information -->
+        <TextView
+            android:id="@+id/timeText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Arrival: 14:30"
+            android:textSize="12sp"
+            android:textColor="#666666"
+            android:layout_marginTop="8dp"
+            android:contentDescription="Arrival Time" />
+
+        <!-- Coach Layout -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Coach Layout:"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:layout_marginTop="12dp"
+            android:contentDescription="Coach Layout Label" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/coachRecycler"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:layout_marginTop="8dp"
+            android:contentDescription="Coach List" />
+
+        <!-- Speak Button -->
+        <Button
+            android:id="@+id/speakButton"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="🔊 Announce in Kannada"
+            android:textColor="@android:color/white"
+            android:background="@color/primary_blue"
+            android:textAllCaps="false"
+            android:layout_marginTop="12dp"
+            android:contentDescription="Speak Button" />
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

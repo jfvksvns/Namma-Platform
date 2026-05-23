@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma Platform</string>
+    <string name="select_station">Select Your Station</string>
+    <string name="next_trains">Next Trains</string>
+    <string name="platform">Platform</string>
+    <string name="coach_layout">Coach Layout</string>
+    <string name="speak">Announce in Kannada</string>
+    <string name="help">Help</string>
+    <string name="error_loading">Error loading station data</string>
+    <string name="no_trains">No trains available for this station</string>
+    <string name="select_station_first">Please select a station first</string>
+</resources>
